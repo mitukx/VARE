@@ -10,6 +10,15 @@ Start with the [project summary](../README.md), then use the paths below to insp
 | How does the control plane fit together? | [Architecture and ownership](architecture.md) |
 | How can I run a lightweight CPU check? | [Quick start](../README.md#quick-start) · [reproduction scripts](../scripts/README.md) |
 
+## Contributors and maintainers
+
+| Need | Start here |
+| --- | --- |
+| Find the owner for a path and where a new artifact belongs | [Repository layout and maintenance](repository-layout.md) |
+| Read the repository's change and evidence rules | [Agent and contributor contract](../AGENTS.md) |
+| Find the current research gap and next admitted work | [Current gaps](current-gaps.md) · [roadmap](roadmap.md) |
+| Find a reproduction or audit command | [Script index](../scripts/README.md) |
+
 ## Systems engineers
 
 | Topic | Implementation and evidence |
